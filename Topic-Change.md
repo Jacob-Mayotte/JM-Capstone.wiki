@@ -1,1 +1,0 @@
-I went from a personal project to Max Berry's Generator project. 
