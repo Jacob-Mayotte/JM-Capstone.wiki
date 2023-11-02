@@ -1,4 +1,4 @@
-I went from a personal project to joining Max Berry's Generator project. 
+Note: I went from a personal project to joining Max Berry's Generator project. 
 
 ### Deliverable Statement: 
 * Construct a formal plan including: 
