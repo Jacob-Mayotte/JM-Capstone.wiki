@@ -5,3 +5,4 @@ Please review: [Topic Change](https://github.com/Jacob-Mayotte/JM-Capstone/wiki/
 Table of contents: 
 
 * [Topic Overview](https://github.com/Jacob-Mayotte/JM-Capstone/wiki/Topic-Change---Project-Overview)
+* [Project Board](https://github.com/users/squatchulator/projects/1/views/1?layout=board)
