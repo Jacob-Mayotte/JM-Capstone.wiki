@@ -4,5 +4,8 @@ Please review: [Topic Change](https://github.com/Jacob-Mayotte/JM-Capstone/wiki/
 
 Table of contents: 
 
-* [Topic Overview](https://github.com/Jacob-Mayotte/JM-Capstone/wiki/Topic-Change---Project-Overview)
+1. [Topic Overview](https://github.com/Jacob-Mayotte/JM-Capstone/wiki/Topic-Change---Project-Overview)
+* [Design Project 1 Overview](https://github.com/Jacob-Mayotte/JM-Capstone/wiki/Design-Project-1-%E2%80%90-Overview-w--Demo)
+*
+2. Misc Links: 
 * [Group Project Board](https://github.com/users/squatchulator/projects/1/views/1?layout=board)
