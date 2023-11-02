@@ -4,5 +4,4 @@ Please review: [Topic Change](https://github.com/Jacob-Mayotte/JM-Capstone/wiki/
 
 Table of contents: 
 
-[Archived Personal Project]()
-* ef
+* [Topic Overview](https://github.com/Jacob-Mayotte/JM-Capstone/wiki/Topic-Change---Project-Overview)
