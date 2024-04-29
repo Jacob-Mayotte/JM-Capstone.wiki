@@ -2,7 +2,6 @@ Summary of accomplishments, tasks worked on, tasks completed:
 
 Accomplishments: Made significant progress on configuring domain controllers at the Leahy Center by installing Windows Server 2022 and researching Domain Controller replication (site-to-site). Organized server rack and labeled wires at Generator for future tasks. Met with Mason to provide updates and establish bi-weekly reporting.
 
-Tasks completed: Installed Windows Server 2022, began research on Domain Controller replication, organized server rack and labeled wires at Generator, and met with Mason to discuss project progress.
 
 Issues encountered and how you addressed them:
 - Encountered issues with the IPMI interface and USB imaging during server setup.
