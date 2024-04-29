@@ -1,13 +1,10 @@
-Summary of accomplishments, tasks worked on, tasks completed:
+Summary of accomplishments: Focused on configuring the test network and installing the second drive in the server. Conducted extensive work on Active Directory (AD) Sites and Services, DC replication, and read-only DC, gaining valuable insights and knowledge in configuring Windows enterprise environments. I began to explore what an Acceptable use policy is 
 
-Accomplishments: Made significant progress on configuring servers at the Leahy Center by installing Windows Server 2022 and researching Domain Controller replication. Organized server rack and labeled wires at Generator for future tasks. Met with Mason to provide updates and establish bi-weekly reporting.
-Tasks completed: Installed Windows Server 2022, began research on Domain Controller replication, organized server rack and labeled wires at Generator, and met with Mason to discuss project progress.
 Issues encountered and how you addressed them:
 
-Encountered issues with the IPMI interface and USB imaging during server setup.
-Addressed by seeking advice from an LC employee, who suggested using Rufus for USB imaging, resolving the issue effectively.
-Skills acquired or strengthened and lessons learned:
+Encountered permissions issues in the LC Vcenter environment and difficulties with segmenting networks properly for replication.
+Addressed by troubleshooting permissions issues and seeking solutions to network segmentation challenges, potentially considering installing both domain controllers at Generator to overcome replication issues.
 
-Strengthened troubleshooting skills by resolving issues with the IPMI interface and USB imaging.
-Learned the importance of seeking assistance and exploring alternative solutions when encountering technical challenges.
-Enhanced communication skills through regular updates with team members and stakeholders, ensuring everyone is informed of project progress and plans.
+Skills acquired or strengthened and lessons learned:
+- Developed problem-solving skills by addressing permissions issues and network segmentation challenges, demonstrating adaptability and resilience in overcoming technical hurdles.
+- Began to understand scope-creep
