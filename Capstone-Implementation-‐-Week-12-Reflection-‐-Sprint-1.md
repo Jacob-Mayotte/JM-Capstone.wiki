@@ -5,6 +5,6 @@ Issues encountered and how you addressed them:
 
 Skills acquired or strengthened and lessons learned:
 
-Strengthened problem-solving skills by identifying and addressing roadblocks, such as the compatibility issue with Windows 10 Home.
-Learned the importance of flexibility and adaptability when faced with unexpected challenges, emphasizing the need to explore alternative solutions to keep the project on track.
-Recognized the significance of thorough system analysis and compatibility checks to prevent future setbacks and ensure smooth project execution.
+- Strengthened problem-solving skills by identifying and addressing roadblocks, such as the compatibility issue with Windows 10 Home.
+- Learned the importance of flexibility and adaptability when faced with unexpected challenges, emphasizing the need to explore alternative solutions to keep the project on track.
+- Recognized the significance of thorough system analysis and compatibility checks to prevent future setbacks and ensure smooth project execution.
